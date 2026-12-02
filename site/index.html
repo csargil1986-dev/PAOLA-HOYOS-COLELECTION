@@ -341,12 +341,11 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
 <!-- HERO -->
 <section class="hx" id="hero" aria-label="Nueva colección">
   <div class="hx-side" data-side="0">
-    <img class="on" src="fotos/hl1-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes" style="object-position:50% 18%">
-    <img src="fotos/hl4-paris.jpg" alt="Modelo de perfil con vestido de encaje champagne" style="object-position:58% 14%">
+    <img class="on" src="fotos/st-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes en estudio oscuro" style="object-position:50% 12%">
+    <img src="fotos/st-creme.jpg" alt="Modelo con halter tejido crema en estudio oscuro" style="object-position:50% 10%">
   </div>
   <div class="hx-side bw" data-side="1">
-    <img class="on" src="fotos/hl2-creme.jpg" alt="Modelo con halter tejido crema y mirada directa" style="object-position:50% 12%">
-    <img src="fotos/hl5-blanc.jpg" alt="Modelo con blusa blanca transparente y collar de corazones" style="object-position:50% 12%">
+    <img class="on" src="fotos/st-paris.jpg" alt="Modelo de perfil con vestido de encaje champagne en estudio oscuro" style="object-position:55% 10%">
   </div>
   <span class="hx-seam" aria-hidden="true"></span>
   <div class="hx-in">
@@ -565,7 +564,7 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
   if(sides.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
     setInterval(function(){
       slide=(slide+1)%2;
-      sides.forEach(function(sd,k){setTimeout(function(){$$('img',sd).forEach(function(im,j){im.classList.toggle('on',j===slide)})},k*700)});
+      sides.forEach(function(sd,k){setTimeout(function(){var ims=$$('img',sd);if(ims.length<2)return;ims.forEach(function(im,j){im.classList.toggle('on',j===slide%ims.length)})},k*700)});
       dots.forEach(function(d,j){d.classList.remove('on');void d.offsetWidth;d.classList.toggle('on',j===slide)});
     },6000);
   }
