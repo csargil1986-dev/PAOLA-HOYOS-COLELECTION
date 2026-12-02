@@ -75,12 +75,14 @@ em{font-style:italic}
 .st:nth-child(1) img{animation-delay:.1s}.st:nth-child(2) img{animation-delay:.28s}.st:nth-child(3) img{animation-delay:.46s}.st:nth-child(4) img{animation-delay:.64s}.st:nth-child(5) img{animation-delay:.82s}
 @keyframes settle{to{transform:scale(1)}}
 .st.on{flex:2.7}
-.st:not(.on) img{filter:brightness(.72) saturate(.85)}
+.st:not(.on) img{filter:brightness(.88) saturate(.92)}
 .st.on img{transform:scale(1.05)}
-.st .lb{position:absolute;left:16px;top:178px;z-index:2;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;display:flex;gap:10px;align-items:center;opacity:.9}
+.st .lb{position:absolute;left:16px;top:150px;z-index:2;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;display:flex;gap:10px;align-items:center;opacity:.9}
+.st:not(.on) .lb{opacity:0}
+.st .lb{transition:opacity .6s}
 .st .lb i{width:26px;height:1px;background:var(--champ);display:block;transition:width .8s var(--ease)}
 .st.on .lb i{width:60px}
-.hero2::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,13,12,.55),transparent 22%,transparent 48%,rgba(14,13,12,.82))}
+.hero2::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,13,12,.5),transparent 20%,transparent 52%,rgba(14,13,12,.74))}
 .h2-in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:space-between;padding-top:96px;padding-bottom:clamp(20px,4vh,40px);pointer-events:none;left:50%;transform:translateX(-50%)}
 .h2-in .eyebrow{color:var(--sand);opacity:0;animation:fadeup 1.2s var(--ease) 1.4s forwards}
 .mega{font-size:clamp(3.4rem,14vw,15rem);line-height:.8;letter-spacing:-.04em;text-transform:uppercase;font-weight:400;display:flex;flex-wrap:wrap;column-gap:.2em;margin-left:-.04em;text-shadow:0 2px 40px rgba(14,13,12,.35)}
@@ -326,11 +328,11 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
 <!-- HERO -->
 <section class="hero2" id="hero">
   <div class="strips" id="strips">
-    <a class="st on" href="#best"><img src="fotos/halter-full.jpg" alt="Top halter de volantes bordó" style="object-position:50% 24%"><span class="lb"><i></i>01 Bordeaux</span></a>
-    <a class="st" href="#best"><img src="fotos/body-corse.jpg" alt="Body de corsé negro con jeans" style="object-position:50% 38%"><span class="lb"><i></i>02 Noir</span></a>
-    <a class="st" href="#best"><img src="fotos/tank-camel.jpg" alt="Top camel y jeans negros" style="object-position:50% 30%"><span class="lb"><i></i>03 Camel</span></a>
-    <a class="st" href="#best"><img src="fotos/encaje-lado.jpg" alt="Top halter marfil de encaje" style="object-position:50% 36%"><span class="lb"><i></i>04 Ivoire</span></a>
-    <a class="st" href="#best"><img src="fotos/vestido-polo.jpg" alt="Vestido polo blanco" style="object-position:50% 24%"><span class="lb"><i></i>05 Blanc</span></a>
+    <a class="st on" href="#best"><img src="fotos/h1-camel.jpg" alt="Retrato con top camel, cabeza inclinada y mirada directa" style="object-position:50% 14%"><span class="lb"><i></i>01 Camel</span></a>
+    <a class="st" href="#best"><img src="fotos/h2-noir.jpg" alt="Modelo con top negro y mirada frontal" style="object-position:50% 24%"><span class="lb"><i></i>02 Noir</span></a>
+    <a class="st" href="#best"><img src="fotos/h3-bordeaux.jpg" alt="Modelo con top halter de volantes bordó, ojos cerrados" style="object-position:50% 16%"><span class="lb"><i></i>03 Bordeaux</span></a>
+    <a class="st" href="#best"><img src="fotos/h4-corset.jpg" alt="Detalle de body corsé con transparencias y falda texturizada" style="object-position:50% 20%"><span class="lb"><i></i>04 Corset</span></a>
+    <a class="st" href="#best"><img src="fotos/h5-onyx.jpg" alt="Retrato con top negro y cabello en diagonal" style="object-position:30% 20%"><span class="lb"><i></i>05 Onyx</span></a>
   </div>
   <div class="wrap h2-in">
     <p class="eyebrow">Noir &amp; Bordeaux · Nueva colección</p>
