@@ -65,37 +65,39 @@ em{font-style:italic}
 .badge.on{transform:scale(1)}
 .burger{display:none}
 
-/* Hero: portada de revista en tiras */
-.hero2{position:relative;height:calc(100svh - 33px);min-height:640px;background:var(--noir);color:var(--bone);overflow:hidden;padding:0;isolation:isolate}
-.strips{position:absolute;inset:0;display:flex;gap:3px}
-.st{position:relative;flex:1;overflow:hidden;display:block;transition:flex 1.3s var(--ease);clip-path:inset(100% 0 0 0);animation:curtain 1.5s var(--ease) forwards}
-.st:nth-child(1){animation-delay:.1s}.st:nth-child(2){animation-delay:.28s}.st:nth-child(3){animation-delay:.46s}.st:nth-child(4){animation-delay:.64s}.st:nth-child(5){animation-delay:.82s}
-@keyframes curtain{to{clip-path:inset(0)}}
-.st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.25);animation:settle 2.4s var(--ease) forwards;transition:transform 1.6s var(--ease),filter .8s}
-.st:nth-child(1) img{animation-delay:.1s}.st:nth-child(2) img{animation-delay:.28s}.st:nth-child(3) img{animation-delay:.46s}.st:nth-child(4) img{animation-delay:.64s}.st:nth-child(5) img{animation-delay:.82s}
-@keyframes settle{to{transform:scale(1)}}
-.st.on{flex:2.7}
-.st:not(.on) img{filter:brightness(.88) saturate(.92)}
-.st.on img{transform:scale(1.05)}
-.st .lb{position:absolute;left:16px;top:150px;z-index:2;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;display:flex;gap:10px;align-items:center;opacity:.9}
-.st:not(.on) .lb{opacity:0}
-.st .lb{transition:opacity .6s}
-.st .lb i{width:26px;height:1px;background:var(--champ);display:block;transition:width .8s var(--ease)}
-.st.on .lb i{width:60px}
-.hero2::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,13,12,.5),transparent 20%,transparent 52%,rgba(14,13,12,.74))}
-.h2-in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:space-between;padding-top:96px;padding-bottom:clamp(20px,4vh,40px);pointer-events:none;left:50%;transform:translateX(-50%)}
-.h2-in .eyebrow{color:var(--sand);opacity:0;animation:fadeup 1.2s var(--ease) 1.4s forwards}
-.mega{font-size:clamp(3.4rem,14vw,15rem);line-height:.8;letter-spacing:-.04em;text-transform:uppercase;font-weight:400;display:flex;flex-wrap:wrap;column-gap:.2em;margin-left:-.04em;text-shadow:0 2px 40px rgba(14,13,12,.35)}
-.mega .w{display:inline-flex;overflow:hidden;padding:.06em .02em .1em}
-.mega .c{display:inline-block;transform:translateY(110%);animation:rise 1.4s var(--ease) forwards}
-.mega .w:last-child .c{font-style:italic;color:var(--sand)}
-@keyframes rise{to{transform:none}}
+/* Hero: campaña a pantalla partida (referencias: Studio F, Aritzia, Meshki) */
+.hx{position:relative;height:calc(100svh - 33px);min-height:640px;background:var(--noir);color:#fff;overflow:hidden;padding:0;isolation:isolate;display:grid;grid-template-columns:1fr 1fr}
+.hx-side{position:relative;overflow:hidden}
+.hx-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.8s var(--ease),transform 7s linear}
+.hx-side img.on{opacity:1;transform:scale(1.0)}
+.hx-side.bw img{filter:grayscale(1) contrast(1.12) brightness(.92)}
+.hx-side:first-child img{filter:contrast(1.06) saturate(1.05)}
+.hx::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:
+  radial-gradient(70% 60% at 50% 62%,rgba(10,9,8,.42),transparent 70%),
+  linear-gradient(180deg,rgba(10,9,8,.45),transparent 18%,transparent 70%,rgba(10,9,8,.55))}
+.hx-seam{position:absolute;top:0;bottom:0;left:50%;width:1px;background:rgba(255,255,255,.18);z-index:2}
+.hx-in{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px 40px;pointer-events:none}
+.hx-kicker{font-size:.7rem;letter-spacing:.42em;text-transform:uppercase;color:#f1e6d2;opacity:0;animation:fadeup 1.2s var(--ease) .5s forwards}
+.hx-title{margin:22px 0 34px;line-height:.86;font-weight:400}
+.hx-title .sm{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(2rem,4.6vw,4.4rem);letter-spacing:-.01em;opacity:0;animation:fadeup 1.4s var(--ease) .8s forwards}
+.hx-title .big{display:block;font-family:var(--serif);font-size:clamp(4.2rem,13vw,13rem);letter-spacing:.04em;text-transform:uppercase;margin-top:-.04em}
+.hx-title .big span{display:inline-block;opacity:0;transform:translateY(40px);filter:blur(10px);animation:unblur 1.4s var(--ease) forwards}
+@keyframes unblur{to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes fadeup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-.h2-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:18px;opacity:0;animation:fadeup 1.2s var(--ease) 2.1s forwards;pointer-events:auto}
-.h2-foot p{max-width:380px;color:#e6ddcf;font-size:.98rem}
-.h2-foot .btn{background:var(--champ);border-color:var(--champ);color:var(--noir)}
-.h2-foot .btn::before{background:var(--bone)}
-.sideinfo{position:absolute;right:max(24px,calc((100% - 1360px)/2));top:50%;z-index:3;font-size:.64rem;letter-spacing:.34em;text-transform:uppercase;writing-mode:vertical-rl;transform:translateY(-50%);color:var(--sand)}
+.hx-cta{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--noir);padding:18px 46px;font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;font-weight:500;opacity:0;animation:fadeup 1.2s var(--ease) 2.1s forwards;position:relative;overflow:hidden;isolation:isolate;transition:color .5s var(--ease),transform .2s}
+.hx-cta::before{content:"";position:absolute;inset:0;background:var(--noir);transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1}
+.hx-cta:hover{color:#fff}.hx-cta:hover::before{transform:none}.hx-cta:active{transform:scale(.97)}
+.hx-dots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;display:flex;gap:10px}
+.hx-dots i{width:34px;height:2px;background:rgba(255,255,255,.3);overflow:hidden;position:relative}
+.hx-dots i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.hx-dots i.on::after{animation:bar 6s linear forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+@media (max-width:860px){
+  .hx{grid-template-columns:1fr}
+  .hx-side.bw,.hx-seam{display:none}
+  .hx-in{justify-content:flex-end;padding-bottom:70px}
+  .hx-title .big{font-size:clamp(3.4rem,17vw,6rem)}
+}
 
 /* Marquee */
 .strip{background:var(--noir);color:var(--sand);overflow:hidden;white-space:nowrap;padding:18px 0}
@@ -301,13 +303,6 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
   .fav{opacity:1}
 }
 @media (max-width:860px){
-  .st:nth-child(n+4){display:none}
-  .st.on{flex:1.8}
-  .sideinfo{display:none}
-  .mega{font-size:clamp(3rem,17vw,6rem);line-height:.82}
-  .st .lb{top:178px;left:10px;font-size:.58rem;letter-spacing:.18em}
-  .st .lb i{display:none}
-  .h2-foot p{display:none}
 }
 @media (max-width:560px){
   .cat-grid{grid-template-columns:repeat(2,1fr)}
@@ -315,8 +310,7 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .rv,.imgrv,.h2-in .eyebrow,.h2-foot,.mega .c{opacity:1!important;transform:none!important}
-  .st{clip-path:none!important}.st img{transform:none!important}
+  .rv,.imgrv,.hx-kicker,.hx-title .sm,.hx-title .big span,.hx-cta{opacity:1!important;transform:none!important;filter:none!important}
 }
 </style>
 </head>
@@ -345,21 +339,22 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
 
 <main id="top">
 <!-- HERO -->
-<section class="hero2" id="hero">
-  <div class="strips" id="strips">
-    <a class="st on" href="#best"><img src="fotos/hl1-noir.jpg" alt="Modelo rubia con vestido de encaje negro, ojos cerrados y collar de diamantes" style="object-position:50% 10%"><span class="lb"><i></i>01 Noir</span></a>
-    <a class="st" href="#best"><img src="fotos/hl2-creme.jpg" alt="Modelo rubia con halter tejido crema y mirada directa" style="object-position:50% 8%"><span class="lb"><i></i>02 Crème</span></a>
-    <a class="st" href="#best"><img src="fotos/hl3-champagne.jpg" alt="Modelo rubia sentada con vestido de encaje champagne" style="object-position:50% 10%"><span class="lb"><i></i>03 Champagne</span></a>
-    <a class="st" href="#best"><img src="fotos/hl4-paris.jpg" alt="Modelo rubia de perfil con vestido de encaje champagne" style="object-position:58% 10%"><span class="lb"><i></i>04 Paris</span></a>
-    <a class="st" href="#best"><img src="fotos/hl5-blanc.jpg" alt="Modelo rubia con blusa blanca transparente y collar de corazones" style="object-position:50% 8%"><span class="lb"><i></i>05 Blanc</span></a>
+<section class="hx" id="hero" aria-label="Nueva colección">
+  <div class="hx-side" data-side="0">
+    <img class="on" src="fotos/hl1-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes" style="object-position:50% 18%">
+    <img src="fotos/hl4-paris.jpg" alt="Modelo de perfil con vestido de encaje champagne" style="object-position:58% 14%">
   </div>
-  <div class="wrap h2-in">
-    <p class="eyebrow">Nueva colección · Noir &amp; Champagne</p>
-    <div>
-      <h1 class="mega" id="mega" aria-label="Paola Hoyos Collection"><span class="w">Paola</span><span class="w">Hoyos</span></h1>
-      <div class="h2-foot"><p>Siluetas que se sienten. Piezas para quien sabe lo que quiere.</p><a href="#best" class="btn">Shop now</a></div>
-    </div>
+  <div class="hx-side bw" data-side="1">
+    <img class="on" src="fotos/hl2-creme.jpg" alt="Modelo con halter tejido crema y mirada directa" style="object-position:50% 12%">
+    <img src="fotos/hl5-blanc.jpg" alt="Modelo con blusa blanca transparente y collar de corazones" style="object-position:50% 12%">
   </div>
+  <span class="hx-seam" aria-hidden="true"></span>
+  <div class="hx-in">
+    <p class="hx-kicker">Nueva colección · Noir &amp; Champagne</p>
+    <h1 class="hx-title" aria-label="El arte de seducir"><span class="sm">el arte de</span><span class="big" id="hxBig">Seducir</span></h1>
+    <a href="#best" class="hx-cta">Shop now</a>
+  </div>
+  <div class="hx-dots" aria-hidden="true"><i class="on"></i><i></i></div>
 </section>
 
 <div class="strip" aria-hidden="true"><div id="marq"></div></div>
@@ -564,15 +559,16 @@ footer li{list-style:none;margin-bottom:9px}footer a:hover{color:var(--bone)}
   apply();
 
 
-  /* Hero: letras que suben + tiras que se abren */
-  var mg=$('#mega'),dl=0;
-  $$('.w',mg).forEach(function(w){var t=w.textContent;w.textContent='';w.setAttribute('aria-hidden','true');t.split('').forEach(function(ch){var sp=document.createElement('span');sp.className='c';sp.textContent=ch;sp.style.animationDelay=(1.2+dl*.08)+'s';dl++;w.appendChild(sp)})});
-  var sts=$$('.st'),cur0=0,hov=false;
-  function setOn(i){cur0=i;sts.forEach(function(x,k){x.classList.toggle('on',k===i)})}
-  sts.forEach(function(x,k){x.addEventListener('mouseenter',function(){hov=true;setOn(k)});x.addEventListener('focus',function(){setOn(k)})});
-  $('#strips').addEventListener('mouseleave',function(){hov=false});
-  setInterval(function(){if(hov||scrollY>200)return;var v=sts.filter(function(x){return x.offsetParent!==null});setOn((cur0+1)%v.length)},3200);
-
+  /* Hero: letras que se enfocan + fundido lento entre campañas */
+  var big=$('#hxBig');if(big){var t=big.textContent;big.textContent='';t.split('').forEach(function(ch,i){var sp=document.createElement('span');sp.textContent=ch;sp.style.animationDelay=(1.05+i*.09)+'s';big.appendChild(sp)})}
+  var sides=$$('.hx-side'),dots=$$('.hx-dots i'),slide=0;
+  if(sides.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){
+      slide=(slide+1)%2;
+      sides.forEach(function(sd,k){setTimeout(function(){$$('img',sd).forEach(function(im,j){im.classList.toggle('on',j===slide)})},k*700)});
+      dots.forEach(function(d,j){d.classList.remove('on');void d.offsetWidth;d.classList.toggle('on',j===slide)});
+    },6000);
+  }
   /* Marquee */
   var w=['New collection','Navidad','Noir & Bordeaux','Effortless power','Paola Hoyos Collection','Hecha para ti'],h='';
   for(var i=0;i<3;i++)w.forEach(function(t){h+='<span>'+t+'</span><b>✦</b>'});
