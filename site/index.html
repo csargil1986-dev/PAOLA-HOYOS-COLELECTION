@@ -278,7 +278,7 @@ footer{padding-top:44px;padding-bottom:26px}
   <!-- Campaña 2: Navidad -->
   <section class="camp second" id="navidad" aria-label="Colección de Navidad">
     <div class="side"><img class="on" src="fotos/nav-retrato.jpg" alt="Modelo con halter satinado rojo, colección de Navidad" style="object-position:50% 36%;--z:1.04;transform-origin:50% 50%"></div>
-    <div class="side"><img class="on" src="fotos/hl3-champagne.jpg" alt="Modelo sentada con vestido de encaje champagne" style="object-position:50% 18%;--z:1.25;transform-origin:65% 20%"></div>
+    <div class="side"><img class="on" src="fotos/nav-sentada.jpg" alt="Modelo sentada con conjunto satinado rojo de encaje" style="object-position:50% 42%;--z:1.12;transform-origin:50% 45%"></div>
     <div class="mid">
       <p class="k">Colección</p>
       <h2><span class="big"><em>Navidad</em></span></h2>
@@ -292,12 +292,12 @@ footer{padding-top:44px;padding-bottom:26px}
       <div class="blk-h rv"><h2 class="h-sec">New arrivals</h2></div>
       <div class="rail-wrap rv">
         <div class="rail" id="rail" tabindex="0" aria-label="Categorías nuevas">
-          <a class="tile" href="#tienda" data-go="vestidos"><img src="fotos/hl1-noir.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span>Vestidos</span></a>
-          <a class="tile" href="#tienda" data-go="tops"><img src="fotos/halter-retrato.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span>Tops</span></a>
-          <a class="tile" href="#tienda" data-go="navidad"><img src="fotos/nav-sentada.jpg" alt="" loading="lazy" style="object-position:50% 35%"><span>Navidad</span></a>
+          <a class="tile" href="#tienda" data-go="vestidos"><img src="fotos/hl3-champagne.jpg" alt="" loading="lazy" style="object-position:50% 18%"><span>Vestidos</span></a>
+          <a class="tile" href="#tienda" data-go="tops"><img src="fotos/halter-manos.jpg" alt="" loading="lazy" style="object-position:50% 18%"><span>Tops</span></a>
+          <a class="tile" href="#tienda" data-go="blusas"><img src="fotos/bralette.jpg" alt="" loading="lazy" style="object-position:50% 18%"><span>Blusas</span></a>
           <a class="tile" href="#tienda" data-go="jeans"><img src="fotos/body-corse.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span>Jeans</span></a>
-          <a class="tile" href="#tienda" data-go="blusas"><img src="fotos/hl5-blanc.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span>Blusas</span></a>
           <a class="tile" href="#tienda" data-go="shorts"><img src="fotos/short-cristales.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span>Shorts</span></a>
+          <a class="tile" href="#tienda" data-go="pijamas"><img src="fotos/pijama-2.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span>Pijamas</span></a>
         </div>
         <button class="arrow l" data-rail="-1" aria-label="Anterior">‹</button>
         <button class="arrow r" data-rail="1" aria-label="Siguiente">›</button>
@@ -362,17 +362,20 @@ footer{padding-top:44px;padding-bottom:26px}
   var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
   /* Catálogo: nombres según lo que se ve en cada foto; precios y tallas por cargar */
   var P=[
-    {id:1,n:'Vestido halter de encaje',c:'Negro',cc:'#111',cat:'vestidos',img:'hl1-noir',alt:'hl1-noir',tag:'Nuevo'},
-    {id:2,n:'Vestido de encaje bordado',c:'Champagne',cc:'#efe0a8',cat:'vestidos',img:'hl4-paris',alt:'hl3-champagne',tag:'Nuevo'},
-    {id:3,n:'Halter satinado con encaje',c:'Rojo',cc:'#8c1c2b',cat:'navidad',img:'nav-retrato',alt:'nav-sentada',tag:'Navidad'},
-    {id:4,n:'Halter tejido',c:'Crema',cc:'#f1e8d6',cat:'tops',img:'hl2-creme',alt:'hl2-creme',tag:'Nuevo'},
-    {id:5,n:'Blusa transparente',c:'Blanco',cc:'#fbfaf7',cat:'blusas',img:'hl5-blanc',alt:'hl5-blanc',tag:'Nuevo'},
-    {id:6,n:'Top halter de volantes',c:'Bordó',cc:'#5b1f2a',cat:'tops',img:'halter-retrato',alt:'halter-full'},
-    {id:7,n:'Body de corsé con cierre',c:'Negro',cc:'#111',cat:'jeans',img:'body-corse'},
-    {id:8,n:'Short denim con cristales',c:'Denim claro',cc:'#a9c4dc',cat:'shorts',img:'short-cristales'}
+    {id:1,n:'Top halter de volantes',c:'Bordó',cc:'#5b1f2a',cat:'tops',img:'halter-full',alt:'halter-3',tag:'Nuevo'},
+    {id:2,n:'Halter satinado con encaje',c:'Rojo',cc:'#8c1c2b',cat:'navidad',img:'nav-suelo',tag:'Navidad'},
+    {id:3,n:'Top cuello alto con encaje',c:'Blanco',cc:'#f7f4ec',cat:'tops',img:'encaje-cuello',alt:'encaje-lado',tag:'Nuevo'},
+    {id:4,n:'Top de escote cuadrado',c:'Negro',cc:'#111',cat:'tops',img:'tank-negro',alt:'tank-negro-2'},
+    {id:5,n:'Top de escote cuadrado',c:'Camel',cc:'#9a6a48',cat:'tops',img:'tank-camel',alt:'tank-camel-2'},
+    {id:6,n:'Vestido polo plisado',c:'Blanco',cc:'#f6f3ee',cat:'vestidos',img:'vestido-polo'},
+    {id:7,n:'Body corsé con transparencias',c:'Negro',cc:'#111',cat:'tops',img:'corse-falda',alt:'corse-detalle'},
+    {id:8,n:'Jeans de pierna ancha',c:'Denim medio',cc:'#4b6f9a',cat:'jeans',img:'jeans-espalda'},
+    {id:10,n:'Blusa de volantes',c:'Crema',cc:'#efe8d4',cat:'blusas',img:'top-volantes'},
+    {id:11,n:'Set de encaje con lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'pijamas',img:'set-lunares'},
+    {id:12,n:'Pijama satinada a rayas',c:'Rosa',cc:'#f3c9d8',cat:'pijamas',img:'pijama-1'}
   ];
   var SIZES=['XS','S','M','L','XL'];
-  var CAT={todo:'Todo',vestidos:'Vestidos',tops:'Tops',blusas:'Blusas',jeans:'Jeans',shorts:'Shorts',navidad:'Navidad'};
+  var CAT={todo:'Todo',pijamas:'Pijamas',vestidos:'Vestidos',tops:'Tops',blusas:'Blusas',jeans:'Jeans',shorts:'Shorts',navidad:'Navidad'};
 
   $('#grid').innerHTML=P.map(function(p){
     return '<article class="prod rv" data-cat="'+p.cat+'"><div class="ph">'
