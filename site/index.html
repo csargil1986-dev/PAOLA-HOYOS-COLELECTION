@@ -64,8 +64,8 @@ button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:0
 /* Campañas 2-up */
 .camp{position:relative;display:grid;grid-template-columns:1fr 1fr;height:min(calc(100svh - 104px),860px);min-height:560px;background:var(--black);overflow:hidden;isolation:isolate}
 .camp .side{position:relative;overflow:hidden}
-.camp .side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1);transition:opacity 1.6s var(--ease),transform 8s linear}
-.camp .side img.on{opacity:1;transform:scale(1)}
+.camp .side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(calc(var(--z,1) * 1.08));transition:opacity 1.6s var(--ease),transform 8s linear}
+.camp .side img.on{opacity:1;transform:scale(var(--z,1))}
 .camp::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(60% 55% at 50% 58%,rgba(0,0,0,.38),transparent 72%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.45))}
 .camp .mid{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px;pointer-events:none}
 .camp .k{font-size:.72rem;letter-spacing:.4em;text-transform:uppercase;color:#efe3cf;opacity:0;animation:up 1s var(--ease) .4s forwards}
@@ -264,8 +264,8 @@ footer{padding-top:44px;padding-bottom:26px}
 <main id="top">
   <!-- Campaña 1 -->
   <section class="camp" id="camp1" aria-label="Nueva colección">
-    <div class="side"><img class="on" src="fotos/hl1-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes" style="object-position:50% 16%"><img src="fotos/hl2-creme.jpg" alt="Modelo con halter tejido crema" style="object-position:50% 12%"></div>
-    <div class="side"><img class="on" src="fotos/hl4-paris.jpg" alt="Modelo de perfil con vestido de encaje champagne" style="object-position:55% 14%"><img src="fotos/hl5-blanc.jpg" alt="Modelo con blusa blanca transparente" style="object-position:50% 12%"></div>
+    <div class="side"><img class="on" src="fotos/hl1-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes" style="object-position:50% 16%;--z:1.18;transform-origin:50% 20%"><img src="fotos/hl2-creme.jpg" alt="Modelo con halter tejido crema" style="object-position:50% 12%;--z:1.28;transform-origin:62% 12%"></div>
+    <div class="side"><img class="on" src="fotos/hl4-paris.jpg" alt="Modelo de perfil con vestido de encaje champagne" style="object-position:55% 14%;--z:1.3;transform-origin:68% 15%"><img src="fotos/hl5-blanc.jpg" alt="Modelo con blusa blanca transparente" style="object-position:50% 12%;--z:1.25;transform-origin:62% 12%"></div>
     <div class="mid">
       <p class="k">Nueva colección</p>
       <h1 aria-label="El arte de seducir"><span class="sm">el arte de</span><span class="big" id="big">Seducir</span></h1>
@@ -277,8 +277,8 @@ footer{padding-top:44px;padding-bottom:26px}
 
   <!-- Campaña 2: Navidad -->
   <section class="camp second" id="navidad" aria-label="Colección de Navidad">
-    <div class="side"><img class="on" src="fotos/nav-retrato.jpg" alt="Modelo con halter satinado rojo, colección de Navidad" style="object-position:50% 30%"></div>
-    <div class="side"><img class="on" src="fotos/hl3-champagne.jpg" alt="Modelo sentada con vestido de encaje champagne" style="object-position:50% 18%"></div>
+    <div class="side"><img class="on" src="fotos/nav-retrato.jpg" alt="Modelo con halter satinado rojo, colección de Navidad" style="object-position:50% 36%;--z:1.04;transform-origin:50% 50%"></div>
+    <div class="side"><img class="on" src="fotos/hl3-champagne.jpg" alt="Modelo sentada con vestido de encaje champagne" style="object-position:50% 18%;--z:1.25;transform-origin:65% 20%"></div>
     <div class="mid">
       <p class="k">Colección</p>
       <h2><span class="big"><em>Navidad</em></span></h2>
