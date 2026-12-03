@@ -92,7 +92,8 @@ button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:0
 .ha-h em{display:block;text-transform:none;color:var(--champ)}
 .ha-cta{opacity:0;animation:up 1s var(--ease) 1.1s forwards}
 .ha-pic{position:relative;overflow:hidden}
-.ha-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;animation:hz 6s var(--ease) both}
+.ha-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;opacity:0;transform:scale(1.1);transition:opacity 1.6s var(--ease),transform 8s linear}
+.ha-pic img.on{opacity:1;transform:scale(1)}
 @keyframes hz{from{transform:scale(1.12)}to{transform:scale(1)}}
 @media (max-width:860px){
   .ha{grid-template-columns:1fr;height:calc(100svh - 104px)}
@@ -241,6 +242,7 @@ footer{padding-top:44px;padding-bottom:26px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
+  .ha-pic img{opacity:0!important}.ha-pic img:first-child{opacity:1!important;transform:none!important}
   .ha-k,.ha-h,.ha-cta,.camp .k,.camp .sm,.camp .cta,.camp .big span,.rv{opacity:1!important;transform:none!important;filter:none!important}
 }
 </style>
@@ -250,7 +252,7 @@ footer{padding-top:44px;padding-bottom:26px}
 
 <div class="topbar pad">
   <a href="#nuevo" class="lft">Mujer</a>
-  <span class="msg">Nueva colección · Noir &amp; Champagne</span>
+  <span class="msg">Nueva colección · Noche &amp; Encaje</span>
   <a href="#navidad" class="rgt">Navidad</a>
 </div>
 
@@ -283,10 +285,15 @@ footer{padding-top:44px;padding-bottom:26px}
   <section class="ha" id="camp1" aria-label="Nueva colección">
     <div class="ha-txt">
       <p class="ha-k">Nueva colección</p>
-      <h1 class="ha-h">Noir<em>&amp; champagne</em></h1>
+      <h1 class="ha-h">Noche<em>&amp; encaje</em></h1>
       <div class="ha-cta"><a href="#tienda" class="b-white">Comprar ahora</a></div>
     </div>
-    <div class="ha-pic"><img src="fotos/hl1-noir.jpg" alt="Modelo con vestido de encaje negro y collar de diamantes" fetchpriority="high"></div>
+    <div class="ha-pic" id="haPic">
+      <img class="on" src="fotos/s3-ciruela.jpg" alt="Modelo con vestido ciruela de hombros descubiertos y collar de diamantes" style="object-position:50% 20%" fetchpriority="high">
+      <img src="fotos/s3-blancos.jpg" alt="Dos modelos con vestidos blancos de encaje con volantes" style="object-position:50% 18%">
+      <img src="fotos/s3-croche-e.jpg" alt="Modelo de espaldas con conjunto de crochet crema y lazo largo" style="object-position:50% 30%">
+      <img src="fotos/s3-encaje.jpg" alt="Modelo con vestido de encaje negro con corsé" style="object-position:50% 20%">
+    </div>
   </section>
 
   <!-- Campaña 2: Navidad -->
@@ -385,6 +392,10 @@ footer{padding-top:44px;padding-bottom:26px}
     {id:7,n:'Body corsé con transparencias',c:'Negro',cc:'#111',cat:'tops',img:'corse-falda',alt:'corse-detalle'},
     {id:8,n:'Jeans de pierna ancha',c:'Denim medio',cc:'#4b6f9a',cat:'jeans',img:'jeans-espalda'},
     {id:10,n:'Blusa de volantes',c:'Crema',cc:'#efe8d4',cat:'blusas',img:'top-volantes'},
+    {id:13,n:'Vestido bordado de flores',c:'Amarillo',cc:'#f2e29a',cat:'vestidos',img:'s3-amarillo',tag:'Nuevo'},
+    {id:14,n:'Conjunto de crochet halter',c:'Crema',cc:'#efe6cf',cat:'pijamas',img:'s3-croche'},
+    {id:15,n:'Vestido midi off-shoulder',c:'Oliva',cc:'#6d6a2f',cat:'vestidos',img:'s3-verde'},
+    {id:16,n:'Top asimétrico de lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'tops',img:'s3-lunares',alt:'s3-lunares2'},
     {id:11,n:'Set de encaje con lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'pijamas',img:'set-lunares'},
     {id:12,n:'Pijama satinada a rayas',c:'Rosa',cc:'#f3c9d8',cat:'pijamas',img:'pijama-1'}
   ];
@@ -422,6 +433,9 @@ footer{padding-top:44px;padding-bottom:26px}
   function auto(){clearInterval(tm);if(!reduce)tm=setInterval(function(){show(cur+1)},6500)}
   $$('#camp1 .arrow').forEach(function(b){b.addEventListener('click',function(){show(cur+(+b.dataset.dir));auto()})});
   auto();
+
+  var hp=$$('#haPic img'),hi=0;
+  if(hp.length>1&&!reduce){setInterval(function(){hp[hi].classList.remove('on');hi=(hi+1)%hp.length;hp[hi].classList.add('on')},6000)}
 
   var rail=$('#rail');
   $$('[data-rail]').forEach(function(b){b.addEventListener('click',function(){rail.scrollBy({left:rail.clientWidth*.8*(+b.dataset.rail),behavior:'smooth'})})});
