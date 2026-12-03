@@ -26,3 +26,5 @@ DSC00406-413 | CORSÉ transparente + minifalda charol, morena | 408 USAR (primer
 DSC00415 | JEANS wide leg rotos detalle frontal con etiqueta | USAR (detalle)
 DSC00417 | JEANS wide leg trasera + corsé con cordones | USAR (espalda, detalle de cordones)
 DSC00421-436 | BLUSA VOLANTES BORDÓ halter con cierre metálico (rubia) | serie larga | MEJORES: 424 (3/4 mirada lateral, cuerpo entero, jeans) · 421 (mirada lateral, manos en cadera, actitud) · 436 (mirada a cámara, volumen, mejor encuadre) | 428/429 frontal rígida DESCARTAR | 433/435 buenas de apoyo
+DSC00437-445 | BLUSA VOLANTES BORDÓ (rubia), segunda tanda | 437 USAR (cuerpo medio, jeans rotos, mirada a cámara) | 440/441 primer plano 3/4 mirando a un lado | 441 USAR (la mejor para hero: detalle, luz suave, perfil) | 442/444/445 apoyada en la pared con la etiqueta a la vista | 444 USAR
+DSC00447/448 | TOP CAMEL escote cuadrado + jeans negros anchos (morena) | 448 USAR (mejor pose, cabeza inclinada, actitud) | 447 casi igual
