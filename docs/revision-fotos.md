@@ -28,3 +28,13 @@ DSC00417 | JEANS wide leg trasera + corsé con cordones | USAR (espalda, detalle
 DSC00421-436 | BLUSA VOLANTES BORDÓ halter con cierre metálico (rubia) | serie larga | MEJORES: 424 (3/4 mirada lateral, cuerpo entero, jeans) · 421 (mirada lateral, manos en cadera, actitud) · 436 (mirada a cámara, volumen, mejor encuadre) | 428/429 frontal rígida DESCARTAR | 433/435 buenas de apoyo
 DSC00437-445 | BLUSA VOLANTES BORDÓ (rubia), segunda tanda | 437 USAR (cuerpo medio, jeans rotos, mirada a cámara) | 440/441 primer plano 3/4 mirando a un lado | 441 USAR (la mejor para hero: detalle, luz suave, perfil) | 442/444/445 apoyada en la pared con la etiqueta a la vista | 444 USAR
 DSC00447/448 | TOP CAMEL escote cuadrado + jeans negros anchos (morena) | 448 USAR (mejor pose, cabeza inclinada, actitud) | 447 casi igual
+## CARPETA 2 (muestreo 1 de cada 4)
+DSC00460-496 | NAVIDAD: halter satinado rojo + falda con encaje, rubia con diadema de renos | 464 (sentada en alfombra, mirada a cámara, cuerpo entero) USAR | 476 (primer plano 3/4, sonrisa suave, la mejor de retrato) USAR | 480/484/488 variaciones de 3/4 con ojos cerrados o mirada lateral | 497 (de pie, mano en la cadera, conjunto top+falda completo) USAR | 468 primer plano ojos cerrados (muy cerrada, diadema cortada) DESCARTAR
+DSC00500 | NAVIDAD dúo: halter rojo satinado + corsé bordó con cordones y gorro de Papá Noel, ambas modelos | USAR (la foto de campaña navideña más completa)
+DSC00504 | NAVIDAD dúo (halter satinado rojo + corsé bordó con cordones, gorro Papá Noel) | USAR (mejor que 500: más cerca, ambas miran a cámara)
+DSC00508 | NAVIDAD corsé bordó con cordones primer plano, gorro de Papá Noel, morena, mirada a cámara | USAR — retrato más fuerte de la carpeta 2
+DSC00512 | NAVIDAD corsé bordó + jeans negros anchos, cuerpo entero, mirada lateral | USAR (cuerpo entero, buena pose)
+DSC00516 | DETRÁS DE CÁMARAS: se ven luces, trípode, taburete | DESCARTAR (pero sirve para "behind the scenes")
+DSC00520/524/528 | NAVIDAD halter satinado rojo corto + jeans, rubia con renos | 528 USAR (primer plano frontal, la más limpia) | 524 cuerpo entero USAR (jeans + etiqueta CELLO visible) | 520 cuerpo medio
+DSC00532/536 | JEANS CELLO detalle (con etiqueta de marca visible) | 536 USAR para catálogo de jeans, 532 más cerrada
+DSC00540 | pesa más de 10 MB, no descargable
