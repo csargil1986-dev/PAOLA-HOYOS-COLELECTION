@@ -42,3 +42,13 @@ DSC00544 | NAVIDAD top de encaje rojo con malla manga larga, morena con renos | 
 DSC00552 | idem top rojo encaje | USAR (frontal, más sobria; ideal para ficha de producto)
 DSC00556/560 | NAVIDAD halter satinado NEGRO + gorro Papá Noel, rubia | 560 USAR (primer plano, mejor luz, mirada directa)
 DSC00564/568 | TOP DE ENCAJE NEGRO con botones chinos (morena, renos) | 564 USAR (mirada frontal, la más editorial: manos en los bolsillos) | 568 sonriendo, más cercana
+## CARPETA 3 (sesión de noche / vestidos) — 3 modelos: rubia clara, rubia con mechas, morena
+DSC08992 | VESTIDO ENCAJE NEGRO con corsé y base nude, rubia con mechas, mirada lateral | USAR (vestido completo, buena pose)
+DSC08997/09005 | VESTIDO VERDE OLIVA off-shoulder con nudo + manga de malla (rubia con mechas, bolso LV visible) | 09005 USAR (cuerpo medio, mano en la cadera) — bolso LV visible
+DSC09035 | VESTIDO BORDÓ/CIRUELA off-shoulder con nudo, rubia clara, collar de diamantes, libros PARIS/LONDON/NEW YORK | USAR — la MÁS EDITORIAL de todas (ojos cerrados, hombro, luz suave, jarrón y libros de decoración)
+DSC09087 | CONJUNTO CROCHÉ CREMA halter (rubia clara), con bolso LV | USAR (mirada directa, la más comercial)
+DSC09096 | CONJUNTO CROCHÉ CREMA de espalda, con lazo largo y collar de corazones | USAR (detalle de espalda, muy buena)
+DSC09142 | VESTIDO AMARILLO bordado con flores, rubia clara, bolso LV, pose de 3/4 | USAR (colorido, muy comercial)
+DSC09290 | TOP LUNARES blanco/negro asimétrico con abertura + jeans, rubia clara, ojos cerrados | USAR (cuerpo medio)
+DSC09296 | idem lunares, detalle del escote y collar | USAR (detalle, sin rostro completo)
+DSC09336 | VESTIDOS BLANCOS de encaje con volantes y espalda abierta, dúo (rubia clara + rubia mechas) | USAR (campaña de dúo, muy bonita)
