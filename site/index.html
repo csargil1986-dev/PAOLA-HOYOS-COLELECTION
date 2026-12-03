@@ -188,6 +188,8 @@ footer{padding-top:44px;padding-bottom:26px}
 .sheet.on{transform:translate(-50%,0);visibility:visible}
 .sh{display:flex;gap:14px;margin-bottom:18px;align-items:start}
 .sh img{width:72px;aspect-ratio:3/4;object-fit:cover}
+.thumbs{display:flex;gap:6px;overflow-x:auto;margin-bottom:16px}.thumbs img{width:48px;aspect-ratio:3/4;object-fit:cover;opacity:.5;cursor:pointer;transition:opacity .2s}.thumbs img.on,.thumbs img:hover{opacity:1}
+.prod .cnt{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.9);color:var(--black);font-size:.68rem;letter-spacing:.08em;padding:3px 8px;text-transform:uppercase;pointer-events:none}
 .sh h3{font-weight:500;font-size:.95rem}
 .sizes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 20px}
 .sizes button{width:52px;height:44px;border:1px solid #cfcac3;font-size:.86rem;transition:all .2s}
@@ -370,6 +372,7 @@ footer{padding-top:44px;padding-bottom:26px}
 </aside>
 <div class="sheet" id="sheet" role="dialog" aria-label="Elegir talla" aria-hidden="true">
   <div class="sh"><img id="shImg" alt=""><div><h3 id="shName"></h3><p style="color:var(--gray);font-size:.84rem;margin-top:4px" id="shColor"></p></div><button class="x" data-close style="margin-left:auto" aria-label="Cerrar">×</button></div>
+  <div id="shTh" class="thumbs"></div>
   <p style="font-size:.8rem;font-weight:600;text-transform:uppercase">Talla</p>
   <div class="sizes" id="sizes"></div>
   <p class="msg" id="msg"></p>
@@ -383,50 +386,47 @@ footer{padding-top:44px;padding-bottom:26px}
   var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
   /* Catálogo: nombres según lo que se ve en cada foto; precios y tallas por cargar */
   var P=[
-    {id:1,n:'Top halter de volantes',c:'Bordó',cc:'#5b1f2a',cat:'tops',img:'halter-full',alt:'halter-3',tag:'Nuevo'},
-    {id:2,n:'Halter satinado con encaje',c:'Rojo',cc:'#8c1c2b',cat:'navidad',img:'nav-suelo',tag:'Navidad'},
-    {id:3,n:'Top cuello alto con encaje',c:'Blanco',cc:'#f7f4ec',cat:'tops',img:'encaje-cuello',alt:'encaje-lado',tag:'Nuevo'},
-    {id:4,n:'Top de escote cuadrado',c:'Negro',cc:'#111',cat:'tops',img:'tank-negro',alt:'tank-negro-2'},
-    {id:5,n:'Top de escote cuadrado',c:'Camel',cc:'#9a6a48',cat:'tops',img:'tank-camel',alt:'tank-camel-2'},
-    {id:6,n:'Vestido polo plisado',c:'Blanco',cc:'#f6f3ee',cat:'vestidos',img:'vestido-polo'},
-    {id:7,n:'Body corsé con transparencias',c:'Negro',cc:'#111',cat:'tops',img:'corse-falda',alt:'corse-detalle'},
-    {id:8,n:'Jeans de pierna ancha',c:'Denim medio',cc:'#4b6f9a',cat:'jeans',img:'jeans-espalda'},
-    {id:10,n:'Blusa de volantes',c:'Crema',cc:'#efe8d4',cat:'blusas',img:'top-volantes'},
-    {id:13,n:'Vestido bordado de flores',c:'Amarillo',cc:'#f2e29a',cat:'vestidos',img:'s3-amarillo',tag:'Nuevo'},
-    {id:14,n:'Conjunto de crochet halter',c:'Crema',cc:'#efe6cf',cat:'pijamas',img:'s3-croche'},
-    {id:15,n:'Vestido midi off-shoulder',c:'Oliva',cc:'#6d6a2f',cat:'vestidos',img:'s3-verde'},
-    {id:16,n:'Top asimétrico de lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'tops',img:'s3-lunares',alt:'s3-lunares2'},
-    {id:18,n:'Vestido corto de encaje',c:'Negro',cc:'#111',cat:'vestidos',img:'s4-negro-halter',alt:'s4-negro-corse',tag:'Nuevo'},
-    {id:19,n:'Pijama de lunares con encaje',c:'Blanco y negro',cc:'#f5f3ef',cat:'pijamas',img:'s4-lunares-pj',alt:'s4-lunares-pj2'},
-    {id:20,n:'Conjunto de punto con bata',c:'Gris',cc:'#a8a8a8',cat:'pijamas',img:'s4-gris'},
-    {id:21,n:'Conjunto satinado con encaje',c:'Chocolate',cc:'#4a3226',cat:'pijamas',img:'s4-chocolate'},
-    {id:22,n:'Vestido de rayas escote profundo',c:'Amarillo',cc:'#f0dc4d',cat:'vestidos',img:'s4-rayas'},
-    {id:23,n:'Top cuello alto drapeado',c:'Negro',cc:'#111',cat:'tops',img:'s4-negro-top'},
-    {id:24,n:'Body de malla transparente',c:'Negro',cc:'#111',cat:'jeans',img:'s4-malla'},
-    {id:25,n:'Blusa de encaje con botones chinos',c:'Café',cc:'#4b3a2e',cat:'blusas',img:'s4-encaje-cafe'},
-    {id:26,n:'Corsé de satén con falda de charol',c:'Negro',cc:'#111',cat:'corses',img:'r-corse-falda',alt:'r-corse-falda2',tag:'Nuevo'},
-    {id:27,n:'Body de cuero con cremallera',c:'Negro',cc:'#111',cat:'corses',img:'r-body-cuero',alt:'r-body-cuero2'},
-    {id:28,n:'Corsé con falda efecto cocodrilo',c:'Negro',cc:'#111',cat:'corses',img:'r-corse-croco'},
-    {id:29,n:'Top halter de volantes',c:'Burdeos',cc:'#5a1620',cat:'tops',img:'r-volantes',alt:'r-volantes2'},
-    {id:30,n:'Top de punto cuello alto con encaje',c:'Blanco',cc:'#f5f3ef',cat:'tops',img:'r-halter-blanco',alt:'r-halter-retrato'},
-    {id:31,n:'Body de cuero con jeans',c:'Negro',cc:'#111',cat:'tops',img:'r-body-jeans'},
-    {id:32,n:'Corsé de encaje con cordones',c:'Burdeos',cc:'#5a1620',cat:'navidad',img:'r2-corse-burdeos',alt:'r2-corse-burdeos2',tag:'Navidad'},
-    {id:33,n:'Top de malla y encaje',c:'Rojo',cc:'#b83a26',cat:'navidad',img:'r2-malla-rojo',alt:'r2-malla-rojo2'},
-    {id:34,n:'Top halter de satén',c:'Rojo',cc:'#9a1b1b',cat:'navidad',img:'r2-halter-rojo',alt:'r2-halter-rojo2'},
-    {id:35,n:'Conjunto satinado con encaje',c:'Rojo',cc:'#8e1a1f',cat:'navidad',img:'r2-set-rojo',alt:'r2-set-rojo2'},
-    {id:36,n:'Top halter de satén',c:'Negro',cc:'#111',cat:'navidad',img:'r2-halter-negro'},
-    {id:37,n:'Blusa de encaje transparente',c:'Negro',cc:'#111',cat:'navidad',img:'r2-blusa-encaje'},
-    {id:38,n:'Look de Navidad: halter y corsé',c:'Rojo y burdeos',cc:'#7a1a22',cat:'navidad',img:'r2-dos-looks'},
-    {id:11,n:'Set de encaje con lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'pijamas',img:'set-lunares'},
-    {id:12,n:'Pijama satinada a rayas',c:'Rosa',cc:'#f3c9d8',cat:'pijamas',img:'pijama-1'}
+    {id:1,n:'Top halter de volantes',c:'Burdeos',cc:'#5a1620',cat:'tops',tag:'Nuevo',imgs:['r-volantes','halter-full','halter-3','halter-retrato','hb5-perfil','r-volantes2','r-volantes3']},
+    {id:2,n:'Top cuello alto con encaje',c:'Blanco',cc:'#f7f4ec',cat:'tops',tag:'Nuevo',imgs:['encaje-cuello','encaje-lado','r-halter-blanco','r-halter-retrato','encaje-duo','r-halter-dos']},
+    {id:3,n:'Corsé con transparencias y falda',c:'Negro',cc:'#111',cat:'corses',tag:'Nuevo',imgs:['r-corse-falda','r-corse-falda2','corse-falda','corse-detalle','r-corse-croco']},
+    {id:4,n:'Body de cuero con cremallera',c:'Negro',cc:'#111',cat:'corses',imgs:['r-body-cuero','r-body-cuero2','r-body-jeans']},
+    {id:5,n:'Top de escote cuadrado',c:'Negro',cc:'#111',cat:'tops',imgs:['tank-negro','tank-negro-2','r-tank-negro']},
+    {id:6,n:'Top de escote cuadrado',c:'Camel',cc:'#9a6a48',cat:'tops',imgs:['tank-camel','tank-camel-2']},
+    {id:7,n:'Vestido polo plisado',c:'Blanco',cc:'#f6f3ee',cat:'vestidos',imgs:['vestido-polo']},
+    {id:8,n:'Jeans de pierna ancha',c:'Denim medio',cc:'#4b6f9a',cat:'jeans',imgs:['jeans-espalda']},
+    {id:9,n:'Blusa de volantes',c:'Crema',cc:'#efe8d4',cat:'blusas',imgs:['top-volantes']},
+    {id:10,n:'Vestido de encaje bordado',c:'Amarillo',cc:'#f2e29a',cat:'vestidos',tag:'Nuevo',imgs:['s3-amarillo','hl4-paris']},
+    {id:11,n:'Vestido halter de lentejuelas',c:'Crema',cc:'#efe6cf',cat:'vestidos',imgs:['hl2-creme']},
+    {id:12,n:'Blusa transparente con falda de tul',c:'Blanco',cc:'#f7f4ec',cat:'blusas',imgs:['hl5-blanc']},
+    {id:13,n:'Conjunto de crochet halter',c:'Crema',cc:'#efe6cf',cat:'pijamas',imgs:['s3-croche']},
+    {id:14,n:'Vestido midi off-shoulder',c:'Oliva',cc:'#6d6a2f',cat:'vestidos',imgs:['s3-verde']},
+    {id:15,n:'Top asimétrico de lunares',c:'Blanco y negro',cc:'#f5f3ef',cat:'tops',imgs:['s3-lunares','s3-lunares2']},
+    {id:16,n:'Vestido corto de encaje',c:'Negro',cc:'#111',cat:'vestidos',tag:'Nuevo',imgs:['s4-negro-halter','s4-negro-corse','hl1-noir']},
+    {id:17,n:'Pijama de lunares con encaje',c:'Blanco y negro',cc:'#f5f3ef',cat:'pijamas',imgs:['s4-lunares-pj','s4-lunares-pj2','set-lunares']},
+    {id:18,n:'Conjunto de punto con bata',c:'Gris',cc:'#a8a8a8',cat:'pijamas',imgs:['s4-gris']},
+    {id:19,n:'Conjunto satinado con encaje',c:'Chocolate',cc:'#4a3226',cat:'pijamas',imgs:['s4-chocolate']},
+    {id:20,n:'Vestido de rayas escote profundo',c:'Amarillo',cc:'#f0dc4d',cat:'vestidos',imgs:['s4-rayas']},
+    {id:21,n:'Top cuello alto drapeado',c:'Negro',cc:'#111',cat:'tops',imgs:['s4-negro-top']},
+    {id:22,n:'Body de malla transparente',c:'Negro',cc:'#111',cat:'tops',imgs:['s4-malla']},
+    {id:23,n:'Blusa de encaje con botones chinos',c:'Café',cc:'#4b3a2e',cat:'blusas',imgs:['s4-encaje-cafe']},
+    {id:24,n:'Pijama satinada a rayas',c:'Rosa',cc:'#f3c9d8',cat:'pijamas',imgs:['pijama-1']},
+    {id:25,n:'Conjunto satinado con encaje',c:'Rojo',cc:'#8e1a1f',cat:'navidad',tag:'Navidad',imgs:['r2-set-rojo','r2-set-rojo2','nav-suelo']},
+    {id:26,n:'Top halter de satén',c:'Rojo',cc:'#9a1b1b',cat:'navidad',tag:'Navidad',imgs:['r2-halter-rojo','r2-halter-rojo2']},
+    {id:27,n:'Corsé de encaje con cordones',c:'Burdeos',cc:'#5a1620',cat:'navidad',tag:'Navidad',imgs:['r2-corse-burdeos','r2-corse-burdeos2','r2-dos-looks']},
+    {id:28,n:'Top de malla y encaje',c:'Rojo',cc:'#b83a26',cat:'navidad',tag:'Navidad',imgs:['r2-malla-rojo','r2-malla-rojo2']},
+    {id:29,n:'Top halter de satén',c:'Negro',cc:'#111',cat:'navidad',tag:'Navidad',imgs:['r2-halter-negro']},
+    {id:30,n:'Blusa de encaje transparente',c:'Negro',cc:'#111',cat:'navidad',tag:'Navidad',imgs:['r2-blusa-encaje']}
   ];
+  P.forEach(function(p){p.img=p.imgs[0]});
+  document.addEventListener('click',function(e){var t=e.target.closest('#shTh img');if(t){$('#shImg').src='fotos/'+t.dataset.s+'.jpg';$$('#shTh img').forEach(function(i){i.classList.toggle('on',i===t)})}});
   var SIZES=['XS','S','M','L','XL'];
-  var CAT={todo:'Todo',pijamas:'Pijamas',vestidos:'Vestidos',tops:'Tops',blusas:'Blusas',jeans:'Jeans',shorts:'Shorts',navidad:'Navidad'};
+  var CAT={todo:'Todo',pijamas:'Pijamas',vestidos:'Vestidos',tops:'Tops',blusas:'Blusas',jeans:'Jeans',shorts:'Shorts',corses:'Corsés',navidad:'Navidad'};
 
   $('#grid').innerHTML=P.map(function(p){
     return '<article class="prod rv" data-cat="'+p.cat+'"><div class="ph">'
-      +'<img src="fotos/'+p.img+'.jpg" alt="'+p.n+' '+p.c.toLowerCase()+'" loading="lazy" style="object-position:50% 18%">'
-      +(p.alt&&p.alt!==p.img?'<img class="alt" src="fotos/'+p.alt+'.jpg" alt="" loading="lazy" style="object-position:50% 18%">':'')
+      +'<img src="fotos/'+p.imgs[0]+'.jpg" alt="'+p.n+' '+p.c.toLowerCase()+'" loading="lazy" style="object-position:50% 18%">'
+      +(p.imgs[1]?'<img class="alt" src="fotos/'+p.imgs[1]+'.jpg" alt="" loading="lazy" style="object-position:50% 18%">':'')
+      +(p.imgs.length>1?'<span class="cnt">'+p.imgs.length+' fotos</span>':'')
       +(p.tag?'<span class="new'+(p.tag==='Navidad'?' xmas':'')+'">'+p.tag+'</span>':'')
       +'<button class="fav" aria-label="Guardar en favoritos"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></button>'
       +'<button class="qa" data-id="'+p.id+'">Compra rápida</button></div>'
@@ -490,7 +490,7 @@ footer{padding-top:44px;padding-bottom:26px}
     var f=e.target.closest('.fav');if(f){f.classList.toggle('on');toast(f.classList.contains('on')?'Guardado en favoritos':'Quitado de favoritos');return}
     var q=e.target.closest('.qa');if(!q)return;
     cp=P.filter(function(x){return x.id===+q.dataset.id})[0];cs=null;
-    $('#shImg').src='fotos/'+cp.img+'.jpg';$('#shName').textContent=cp.n;$('#shColor').textContent=cp.c;$('#msg').textContent='';
+    $('#shImg').src='fotos/'+cp.img+'.jpg';$('#shTh').innerHTML=cp.imgs.length>1?cp.imgs.map(function(x,k){return '<img src="fotos/'+x+'.jpg" alt="" data-s="'+x+'"'+(k?'':' class="on"')+'>'}).join(''):'';$('#shName').textContent=cp.n;$('#shColor').textContent=cp.c;$('#msg').textContent='';
     $('#sizes').innerHTML=SIZES.map(function(s){return '<button data-s="'+s+'">'+s+'</button>'}).join('');
     open(sheet);
   });
