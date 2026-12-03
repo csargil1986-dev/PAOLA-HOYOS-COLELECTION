@@ -38,3 +38,7 @@ DSC00516 | DETRÁS DE CÁMARAS: se ven luces, trípode, taburete | DESCARTAR (pe
 DSC00520/524/528 | NAVIDAD halter satinado rojo corto + jeans, rubia con renos | 528 USAR (primer plano frontal, la más limpia) | 524 cuerpo entero USAR (jeans + etiqueta CELLO visible) | 520 cuerpo medio
 DSC00532/536 | JEANS CELLO detalle (con etiqueta de marca visible) | 536 USAR para catálogo de jeans, 532 más cerrada
 DSC00540 | pesa más de 10 MB, no descargable
+DSC00544 | NAVIDAD top de encaje rojo con malla manga larga, morena con renos | USAR (3/4 inclinada, mirada fuerte, la mejor de moda de esta carpeta)
+DSC00552 | idem top rojo encaje | USAR (frontal, más sobria; ideal para ficha de producto)
+DSC00556/560 | NAVIDAD halter satinado NEGRO + gorro Papá Noel, rubia | 560 USAR (primer plano, mejor luz, mirada directa)
+DSC00564/568 | TOP DE ENCAJE NEGRO con botones chinos (morena, renos) | 564 USAR (mirada frontal, la más editorial: manos en los bolsillos) | 568 sonriendo, más cercana
