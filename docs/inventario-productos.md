@@ -6,10 +6,10 @@ Cada fila es una prenda con todas sus fotos. Nombres y colores puestos a partir 
 |---|---|---|---|---|
 | 1 | Top halter de volantes | Burdeos | tops | 7: r-volantes, halter-full, halter-3, halter-retrato, hb5-perfil, r-volantes2, r-volantes3 |
 | 2 | Top cuello alto con encaje | Blanco | tops | 6: encaje-cuello, encaje-lado, r-halter-blanco, r-halter-retrato, encaje-duo, r-halter-dos |
-| 3 | Corsé con transparencias y falda | Negro | corses | 5: r-corse-falda, r-corse-falda2, corse-falda, corse-detalle, r-corse-croco |
-| 4 | Body de cuero con cremallera | Negro | corses | 3: r-body-cuero, r-body-cuero2, r-body-jeans |
-| 5 | Top de escote cuadrado | Negro | tops | 3: tank-negro, tank-negro-2, r-tank-negro |
-| 6 | Top de escote cuadrado | Camel | tops | 2: tank-camel, tank-camel-2 |
+| 3 | Corsé con transparencias y falda | Negro | corses | 6: r-corse-falda, r-corse-falda2, r-body-cuero2, corse-falda, corse-detalle, r-corse-croco |
+| 4 | Body de cuero con cremallera | Negro | corses | 2: r-body-cuero, r-body-jeans |
+| 5 | Top de escote cuadrado | Negro | tops | 2: tank-negro, tank-negro-2 |
+| 6 | Top de escote cuadrado | Camel | tops | 3: tank-camel, tank-camel-2, r-tank-negro |
 | 7 | Vestido polo plisado | Blanco | vestidos | 1: vestido-polo |
 | 8 | Jeans de pierna ancha | Denim medio | jeans | 1: jeans-espalda |
 | 9 | Blusa de volantes | Crema | blusas | 1: top-volantes |
