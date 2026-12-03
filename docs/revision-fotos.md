@@ -1,0 +1,28 @@
+# Revisión F1 (Fotos Paola Hoyos / carpeta 1) — notas por foto
+DSC00028 | JEANS/SHORTS detalle | short denim con cristales, torso-muslos, recorte limpio | USAR (detalle)
+DSC00029 | (vista antes) shorts cristales
+DSC00337 | VESTIDOS | vestido polo blanco plisado, frontal, morena | ya usada
+DSC00338 | (vista antes) vestido polo
+DSC00359 | TOPS | bralette encaje negro, cruz esmeralda, rubia 3/4 | casi igual a 360
+DSC00360 | TOPS | idem, mejor mano/encuadre | USAR (mejor del par)
+DSC00361 | JEANS | top blanco cuello alto + jeans flare con abertura, frontal cuerpo entero | USAR (frontal)
+DSC00362 | JEANS | idem 361 | repetida
+DSC00363 | JEANS | mismo look de perfil 3/4, se ve la abertura del bota campana | USAR (mejor jeans)
+DSC00364 | JEANS | idem 363 | repetida
+DSC00365-376 | TOP BLANCO cuello alto + encaje (morena) | serie de 12 casi iguales
+  366/367/368: 3/4 frontal | 367 buena (luz pareja)
+  369/370: sonriendo, primer plano | 369 USAR (retrato cálido, ojos abiertos)
+  371: JEANS flare cuerpo entero frontal, mirada directa | USAR (mejor jeans frontal)
+  373/374: ojos cerrados/pose rara | DESCARTAR
+  375/376: retrato primer plano mirada directa, pelo largo | 375 USAR (retrato editorial)
+DSC00377-383 | JEANS dúo (rubia jeans recto rasgado rodilla + morena flare) | 380/382/383 cuerpo entero | 383 USAR (mejor dúo jeans)
+DSC00384-386 | JEANS detalle recto rasgado | 386 USAR (detalle textura+etiqueta), 384 cuerpo medio
+DSC00387-389 | (387 vista antes; 388/389 pesan >10MB, no descargables por el conector)
+DSC00390 | CORSÉ negro + falda cocodrilo charol, morena frontal rostro+torso | USAR (muy buena)
+DSC00391/393/394 | CORSÉ negro transparente + falda cocodrilo, morena | 393 USAR (mano en la falda, más actitud), 391 frontal, 394 más oscura | 
+DSC00398/399/401/403 | CORSÉ cuero con cierre + jeans wide leg ROTOS, rubia | 401 USAR cuerpo entero; 399 y 403 primeros planos (403 el más fuerte); 398 3/4 apoyada
+DSC00405 | CORSÉ transparente + minifalda charol liso, morena cuerpo 3/4 | USAR
+DSC00406-413 | CORSÉ transparente + minifalda charol, morena | 408 USAR (primer plano frontal, mejor luz) | 410 USAR (pose de actitud, cabeza inclinada, la más editorial) | 412 casi igual a 410 | 413 detalle torso sin cara
+DSC00415 | JEANS wide leg rotos detalle frontal con etiqueta | USAR (detalle)
+DSC00417 | JEANS wide leg trasera + corsé con cordones | USAR (espalda, detalle de cordones)
+DSC00421-436 | BLUSA VOLANTES BORDÓ halter con cierre metálico (rubia) | serie larga | MEJORES: 424 (3/4 mirada lateral, cuerpo entero, jeans) · 421 (mirada lateral, manos en cadera, actitud) · 436 (mirada a cámara, volumen, mejor encuadre) | 428/429 frontal rígida DESCARTAR | 433/435 buenas de apoyo
